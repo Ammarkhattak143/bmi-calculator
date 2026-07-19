@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>BMI Calculator</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="app">
+
+    <section class="calculator-card">
+
+      <div class="header">
+
+        <span class="badge">
+          HEALTH TOOL
+        </span>
+
+        <h1>
+          BMI Calculator
+        </h1>
+
+        <p>
+          Calculate your Body Mass Index and understand your health category.
+        </p>
+
+      </div>
+
+      <form id="bmiForm">
+
+        <div class="input-group">
+
+          <label for="height">
+            Height
+          </label>
+
+          <div class="input-wrapper">
+
+            <input
+              type="number"
+              id="height"
+              placeholder="Enter height"
+              min="1"
+              required
+            >
+
+            <span>
+              cm
+            </span>
+
+          </div>
+
+        </div>
+
+        <div class="input-group">
+
+          <label for="weight">
+            Weight
+          </label>
+
+          <div class="input-wrapper">
+
+            <input
+              type="number"
+              id="weight"
+              placeholder="Enter weight"
+              min="1"
+              required
+            >
+
+            <span>
+              kg
+            </span>
+
+          </div>
+
+        </div>
+
+        <button type="submit">
+          Calculate BMI
+        </button>
+
+      </form>
+
+      <section
+        id="result"
+        class="result hidden"
+      >
+
+        <p class="result-label">
+          Your BMI
+        </p>
+
+        <h2 id="bmiValue">
+          0
+        </h2>
+
+        <p id="bmiCategory">
+          —
+        </p>
+
+        <div class="bmi-scale">
+
+          <div class="scale-bar">
+
+            <span></span>
+
+          </div>
+
+          <div class="scale-labels">
+
+            <span>Underweight</span>
+            <span>Normal</span>
+            <span>Overweight</span>
+            <span>Obese</span>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <p class="disclaimer">
+        BMI is a general screening tool and should not replace professional medical advice.
+      </p>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
